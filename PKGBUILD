@@ -1,7 +1,7 @@
 # Maintainer: dreamscache.d <dreamscache.d@gmail.com>
 _pkgname=recaf
 pkgname=${_pkgname}-git
-pkgver=r5199.8531fb767
+pkgver=r5391.8c6de6861
 pkgrel=1
 pkgdesc="A modern Java bytecode editor"
 arch=("any")

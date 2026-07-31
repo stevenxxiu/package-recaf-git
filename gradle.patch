@@ -14,7 +14,7 @@ index 36c722858..e5800e37c 100644
 -        }
 -    }
 -
-     // Append options for unchecked/deprecation
+     // Append options for unchecked/deprecation, debug info, and parameter names.
      tasks.withType(JavaCompile).configureEach {
          options.compilerArgs << '-Xlint:unchecked' << '-Xlint:deprecation' << '-g' << '-parameters'
 @@ -150,10 +142,6 @@ implementation fileTree(dir: "$rootProject.projectDir/libs", include: ['*.jar'])

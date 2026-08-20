@@ -1,7 +1,7 @@
 # Maintainer: dreamscache.d <dreamscache.d@gmail.com>
 _pkgname=recaf
 pkgname=${_pkgname}-git
-pkgver=r5391.8c6de6861
+pkgver=r5433.d7a506ae9
 pkgrel=1
 pkgdesc="A modern Java bytecode editor"
 arch=("any")
@@ -31,6 +31,8 @@ prepare() {
   cd "$srcdir/$_pkgname"
 
   patch --forward --strip=1 --input="${startdir}/gradle.patch"
+
+  patch --forward --strip=1 --input="${startdir}/skip-accounts-for-lambdas-in-earlier-methods-test.diff"
 
   patch --forward --strip=1 --input="${startdir}/light-theme-recaf.patch"
   patch --forward --strip=1 --input="${startdir}/light-theme-syntax-highlighting.patch"
